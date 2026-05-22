@@ -91,8 +91,7 @@ public class DashboardPanel extends BasePanel {
         HBox stats = new HBox(14);
         stats.setFillHeight(true);
 
-        // Staggered delay pentru fiecare stat card
-        // Card pentru burger cu imagine din resources
+
         VBox burgerCard = createStatCardWithImage(
                 "/images/burger.png",
                 String.valueOf(totalProduse),
